@@ -51,13 +51,16 @@ Run command: patch -p1 \< Simplify-linking-with-libgc.patch
 – Note: this sets the environmental variable VFLAGS to have v use clang-mp-3.8
 2) Run command: ./v
 - You should see this if v is running correctly:
-![V running in terminal](v_in_terminal.png)
+<img width="503" height="364" alt="v_in_terminal" src="https://github.com/user-attachments/assets/53328488-ad6e-4316-b22d-bb2f988bfa5c" />
+
+
 
 Issues
 
 - If you see this error message:
 
 `================== C compilation error (from cc): ==============`
+` ` 
 `cc: i686-apple-darwin8-gcc-4.0.1: @/private/tmp/v\_501/program.01KN4GQ2DXRMN596X1AEB49S7T.tmp.c.rsp: No such file or directory`
 `cc: i686-apple-darwin8-gcc-4.0.1: no input files`
 
