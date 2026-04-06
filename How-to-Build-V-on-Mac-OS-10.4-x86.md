@@ -66,10 +66,10 @@ Issues
 `cc: i686-apple-darwin8-gcc-4.0.1: no input files`
 
 
-This means v is trying to use /usr/bin/cc. Since this points to a version of gcc that does not support C11, it can't be used. 
-The fix for this issue is to use the VFLAGS environmental variable to use clang-mp-3.8. 
-Exit v. Then run this command: export VFLAGS="-cc clang-mp-3.8"
-Then start v again. The error should be gone one.
+This means v is trying to use /usr/bin/cc. Since this points to a version of gcc that does not support C11, it can't be used.<br>
+The fix for this issue is to use the VFLAGS environmental variable to use clang-mp-3.8.<br> 
+Exit v. Then run this command: `export VFLAGS="-cc clang-mp-3.8"` <br>
+Then start v again. The error should be gone one.<br>
 
 
 Last updated: 4-5-2026
