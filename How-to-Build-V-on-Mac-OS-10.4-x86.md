@@ -51,7 +51,7 @@ Run command: patch -p1 \< Simplify-linking-with-libgc.patch
 – Note: this sets the environmental variable VFLAGS to have v use clang-mp-3.8
 2) Run command: ./v
 - You should see this if v is running correctly:
-
+![V running in terminal](url)
 
 Issues
 
