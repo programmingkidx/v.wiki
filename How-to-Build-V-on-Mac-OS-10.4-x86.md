@@ -26,8 +26,7 @@
 4) Run command: git clone [https://github.com/bdwgc/libatomic\_ops](https://github.com/bdwgc/libatomic_ops)
 5) Run command: ./autogen.sh
 6) Run command: CC=clang-mp-3.8 CXX=clang++-mp-3.8 ./configure --disable-shared --enable-atic && make
-7) Run command: mv .libs/libgc.a ./libgc.a
-- This will place the libgc.a file in the bdwgc folder.
+7) Run command: mv .libs/libgc.a ./libgc.a<br>Note: This will place the libgc.a file in the bdwgc folder.
 
  
 <u>Download the v source code</u>
