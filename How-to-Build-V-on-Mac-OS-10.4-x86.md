@@ -38,9 +38,11 @@
 
 <u>Build v</u>
 1) cd to the v folder if not already there.
-2) Apply these patches:
-Run command: patch -p1 \< Add-Macports-legacy-software-options-to-builder-v2.patch
-Run command: patch -p1 \< Simplify-linking-with-libgc.patch
+2) Apply these patches:<br>
+Run command: patch -p1 \< [Add-Macports-legacy-software-options-to-builder-v2.patch](https://github.com/user-attachments/files/26493254/Add-Macports-legacy-software-options-to-builder-v2.patch)<br>
+Run command: patch -p1 \< 
+[Simplify-linking-with-libgc.patch](https://github.com/user-attachments/files/26493263/Simplify-linking-with-libgc.patch)
+
 3) Run command: `CC=clang-mp-3.8 LEGACYREPO=https://github.com/programmingkidx/macports-legacy-support make -j`
 - Ignore the error message about missing the file libgc.a.
 4) Copy the file bdwgc/libgc.a to the folder v/thirdparty/tcc/lib/.
