@@ -43,13 +43,14 @@ Run command: patch -p1 \<
 [Simplify-linking-with-libgc.patch](https://github.com/user-attachments/files/26493263/Simplify-linking-with-libgc.patch)
 
 3) Run command: `CC=clang-mp-3.8 LEGACYREPO=https://github.com/programmingkidx/macports-legacy-support make -j`
-<br>Ignore the error message about missing the file libgc.a.
+<br>Ignore the error message about missing the file libgc.a or a message mentioning gcc-4.0.1.
 4) Copy the file bdwgc/libgc.a to the folder v/thirdparty/tcc/lib/.
 
 
 <u>Run v</u>
 1) Run command: `export VFLAGS="-cc clang-mp-3.8"`
 <br>– Note: this sets the environmental variable VFLAGS to have v use clang-mp-3.8
+<br>-It is suggested that this line be added to the .bash_profile file in your home folder.
 2) Run command: `./v`
 <br>- You should see this if v is running correctly:
 <img width="503" height="364" alt="v_in_terminal" src="https://github.com/user-attachments/assets/53328488-ad6e-4316-b22d-bb2f988bfa5c" />
