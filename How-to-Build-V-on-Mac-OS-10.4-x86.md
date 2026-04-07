@@ -50,7 +50,7 @@ Run command: patch -p1 \<
 <u>Run v</u>
 1) Run command: `export VFLAGS="-cc clang-mp-3.8"`
 <br>– Note: this sets the environmental variable VFLAGS to have v use clang-mp-3.8
-<br>-It is suggested that this line be added to the .bash_profile file in your home folder.
+<br>- It is suggested that this line be added to the .bash_profile file in your home folder.
 2) Run command: `./v`
 <br>- You should see this if v is running correctly:
 <img width="503" height="364" alt="v_in_terminal" src="https://github.com/user-attachments/assets/53328488-ad6e-4316-b22d-bb2f988bfa5c" />
